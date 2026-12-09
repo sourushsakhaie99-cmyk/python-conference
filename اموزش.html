@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کنفرانس جامع پایتون</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: #0b0b16;
+    color: white;
+    line-height: 2;
+}
+
+header {
+    background: linear-gradient(135deg,#24104d,#111827);
+    padding: 45px 20px;
+    text-align: center;
+}
+
+header img {
+    width: 110px;
+}
+
+header h1 {
+    color: #b794ff;
+    font-size: 38px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+nav {
+    background: #17172a;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #c4a5ff;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #22d3ee;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    background: #151526;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 18px;
+    border: 1px solid #353052;
+}
+
+h2 {
+    color: #a78bfa;
+    border-right: 4px solid #22d3ee;
+    padding-right: 12px;
+}
+
+section img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin: 15px 0;
+}
+
+.highlight {
+    color: #22d3ee;
+    font-weight: bold;
+}
+
+pre {
+    direction: ltr;
+    text-align: left;
+    background: #080813;
+    color: #86efac;
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.card {
+    background: #22213b;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+}
+
+button {
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #6d28d9;
+}
+
+#result {
+    color: #4ade80;
+    font-weight: bold;
+}
+
+footer {
+    background: #17172a;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg">
+<h1>دنیای شگفت‌انگیز پایتون</h1>
+<p>آشنایی با یکی از محبوب‌ترین زبان‌های برنامه‌نویسی جهان</p>
+<p>ارائه آموزشی ویژه دانش‌آموزان پایه هشتم</p>
+</header>
+
+<nav>
+<a href="#intro">معرفی</a>
+<a href="#history">تاریخچه</a>
+<a href="#features">ویژگی‌ها</a>
+<a href="#uses">کاربردها</a>
+<a href="#code">آموزش کدنویسی</a>
+<a href="#quiz">آزمون</a>
+</nav>
+
+<div class="container">
+
+<section id="intro">
+<h2>۱. پایتون چیست؟</h2>
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1000">
+
+<p>
+پایتون یک زبان برنامه‌نویسی قدرتمند و محبوب است.
+با استفاده از این زبان می‌توان به کامپیوتر دستور داد
+تا کارهای مختلفی را انجام دهد.
+</p>
+
+<p>
+پایتون به دلیل سادگی و خوانایی بالا برای افراد مبتدی
+بسیار مناسب است. حتی کسانی که هیچ تجربه‌ای در
+برنامه‌نویسی ندارند می‌توانند یادگیری آن را شروع کنند.
+</p>
+
+<p>
+برنامه‌نویسی یعنی نوشتن دستورهایی که کامپیوتر
+آن‌ها را اجرا می‌کند. این دستورها می‌توانند برای
+ساخت بازی، سایت، نرم‌افزار و ابزارهای هوشمند استفاده شوند.
+</p>
+</section>
+
+<section id="history">
+<h2>۲. تاریخچه پایتون</h2>
+
+<p>
+زبان برنامه‌نویسی پایتون توسط برنامه‌نویسی به نام
+گیدو فان روسوم ساخته شد.
+</p>
+
+<p>
+ساخت پایتون در اواخر دهه ۱۹۸۰ آغاز شد و اولین
+نسخه عمومی آن در سال ۱۹۹۱ منتشر شد.
+</p>
+
+<p>
+هدف سازنده این بود که زبانی ساده، قابل فهم و
+در عین حال قدرتمند ایجاد کند.
+</p>
+
+<p>
+امروزه پایتون در شرکت‌های بزرگ فناوری، دانشگاه‌ها،
+مراکز تحقیقاتی و پروژه‌های علمی استفاده می‌شود.
+</p>
+</section>
+
+<section id="features">
+<h2>۳. ویژگی‌های مهم پایتون</h2>
+
+<div class="card">
+<h3 class="highlight">سادگی</h3>
+یادگیری پایتون نسبت به بسیاری از زبان‌های دیگر آسان‌تر است.
+</div>
+
+<div class="card">
+<h3 class="highlight">رایگان بودن</h3>
+پایتون یک زبان متن‌باز است و می‌توان آن را رایگان دریافت کرد.
+</div>
+
+<div class="card">
+<h3 class="highlight">سرعت در برنامه‌نویسی</h3>
+با پایتون می‌توان با تعداد خطوط کمتری برنامه‌های مختلف ساخت.
+</div>
+
+<div class="card">
+<h3 class="highlight">چندمنظوره بودن</h3>
+از پایتون در زمینه‌های مختلف علمی و فناوری استفاده می‌شود.
+</div>
+</section>
+
+<section id="uses">
+<h2>۴. کاربردهای پایتون</h2>
+
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1000">
+
+<p><b>۱. هوش مصنوعی:</b> ساخت سیستم‌هایی که می‌توانند داده‌ها را تحلیل کنند و از آن‌ها یاد بگیرند.</p>
+
+<p><b>۲. ساخت بازی:</b> طراحی بازی‌های ساده و حتی پروژه‌های پیچیده‌تر.</p>
+
+<p><b>۳. طراحی سایت:</b> ساخت بخش‌های مختلف وب‌سایت‌ها.</p>
+
+<p><b>۴. علم و ریاضی:</b> انجام محاسبات و تحلیل اطلاعات علمی.</p>
+
+<p><b>۵. رباتیک:</b> کنترل و برنامه‌ریزی برخی ربات‌ها.</p>
+
+<p><b>۶. امنیت سایبری:</b> ساخت ابزارهای قانونی برای بررسی امنیت سیستم‌ها.</p>
+
+<p><b>۷. تحلیل داده:</b> بررسی حجم زیادی از اطلاعات و پیدا کردن الگوها.</p>
+</section>
+
+<section id="code">
+<h2>۵. اولین برنامه پایتون</h2>
+
+<p>
+برای نوشتن برنامه پایتون می‌توان از نرم‌افزارهایی
+مانند VS Code استفاده کرد.
+</p>
+
+<p>
+اولین دستور معروف در پایتون دستور print است.
+این دستور برای نمایش متن یا اطلاعات استفاده می‌شود.
+</p>
+
+<pre>
+print("Hello World!")
+</pre>
+
+<p>خروجی برنامه:</p>
+
+<pre>
+Hello World!
+</pre>
+
+<h3 class="highlight">متغیرها در پایتون</h3>
+
+<p>
+متغیر مانند یک جعبه است که اطلاعات را در خود نگهداری می‌کند.
+برای مثال می‌توان نام یا سن یک شخص را در متغیر ذخیره کرد.
+</p>
+
+<pre>
+name = "Soroush"
+age = 14
+
+print(name)
+print(age)
+</pre>
+
+<h3 class="highlight">شرط‌ها</h3>
+
+<p>
+با استفاده از شرط‌ها می‌توان به کامپیوتر گفت
+اگر اتفاقی رخ داد، دستور مشخصی را اجرا کند.
+</p>
+
+<pre>
+age = 14
+
+if age >= 12:
+    print("Welcome")
+else:
+    print("Not allowed")
+</pre>
+
+<h3 class="highlight">حلقه تکرار</h3>
+
+<p>
+حلقه‌ها باعث می‌شوند یک دستور چندین بار اجرا شود.
+</p>
+
+<pre>
+for i in range(5):
+    print("Python")
+</pre>
+
+<p>این برنامه کلمه Python را پنج بار نمایش می‌دهد.</p>
+
+<h3 class="highlight">توابع</h3>
+
+<p>
+تابع مجموعه‌ای از دستورهاست که می‌توانیم
+آن را در قسمت‌های مختلف برنامه استفاده کنیم.
+</p>
+
+<pre>
+def hello():
+    print("Hello!")
+
+hello()
+</pre>
+</section>
+
+<section>
+<h2>۶. چرا یادگیری پایتون مهم است؟</h2>
+
+<p>
+امروزه فناوری در تمام قسمت‌های زندگی ما حضور دارد.
+از گوشی‌های هوشمند گرفته تا خودروها و سیستم‌های هوشمند،
+همه به نوعی از برنامه‌نویسی استفاده می‌کنند.
+</p>
+
+<p>
+یادگیری پایتون می‌تواند به ما کمک کند تا خلاق‌تر شویم،
+مسائل را بهتر حل کنیم و ایده‌های خود را به برنامه‌های
+واقعی تبدیل کنیم.
+</p>
+
+<p>
+همچنین یادگیری این زبان می‌تواند شروع خوبی برای
+ورود به دنیای هوش مصنوعی، علوم کامپیوتر و فناوری باشد.
+</p>
+</section>
+
+<section id="quiz">
+<h2>۷. آزمون پایانی کنفرانس</h2>
+
+<p>سؤال ۱: پایتون چه نوع زبانی است؟</p>
+
+<button onclick="check(1,'a')">زبان برنامه‌نویسی</button>
+<button onclick="check(1,'b')">زبان نقاشی</button>
+
+<p>سؤال ۲: سازنده پایتون چه کسی است؟</p>
+
+<button onclick="check(2,'a')">بیل گیتس</button>
+<button onclick="check(2,'b')">گیدو فان روسوم</button>
+
+<p>سؤال ۳: کدام دستور برای نمایش متن است؟</p>
+
+<button onclick="check(3,'a')">print</button>
+<button onclick="check(3,'b')">input</button>
+
+<p>سؤال ۴: پایتون در کدام زمینه کاربرد دارد؟</p>
+
+<button onclick="check(4,'a')">هوش مصنوعی</button>
+<button onclick="check(4,'b')">هیچ‌کدام</button>
+
+<p id="result">پاسخ‌های خود را انتخاب کن!</p>
+</section>
+
+<section>
+<h2>۸. نتیجه‌گیری</h2>
+
+<p>
+پایتون یکی از زبان‌های مهم و کاربردی دنیای امروز است.
+سادگی، قدرت و امکانات فراوان آن باعث شده افراد زیادی
+در سراسر جهان از آن استفاده کنند.
+</p>
+
+<p>
+شاید شما هم در آینده با یادگیری پایتون بتوانید
+بازی، نرم‌افزار یا حتی یک سیستم هوش مصنوعی بسازید!
+</p>
+
+<h2 style="text-align:center;color:#22d3ee">
+ممنون از توجه شما ❤️
+</h2>
+</section>
+
+</div>
+
+<footer>
+<p>طراحی و ارائه کنفرانس پایتون</p>
+<p>سازنده: سروش سخایی | پایه هشتم</p>
+<p>Python Education Project 2026</p>
+</footer>
+
+<script>
+let answers = {
+    1:'a',
+    2:'b',
+    3:'a',
+    4:'a'
+};
+
+let selected = {};
+let result = document.getElementById("result");
+
+function check(question, answer) {
+    selected[question] = answer;
+
+    let score = 0;
+    let count = Object.keys(selected).length;
+
+    for (let q in selected) {
+        if (selected[q] === answers[q]) {
+            score++;
+        }
+    }
+
+    result.innerText =
+    "پاسخ داده شده: " + count +
+    " از 4 | امتیاز فعلی: " + score;
+    
+    if (count === 4) {
+        result.innerText += " | آزمون تمام شد!";
+    }
+}
+</script>
+
+</body>
+</html>
